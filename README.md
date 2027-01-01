@@ -66,17 +66,24 @@ Si vous souhaitez contribuer :
 # Support
 
 - Vous aimez ce projet ? **Laissez un commentaire** sur le site de l’application !
-- Pour toute question, contactez-moi : <prenommer@proton.me>
+- Pour toute question, contactez-moi : <claude.blet11@outlook.fr>
 
 # Auteur
 
 - 👤 **Claude BLET**
 - 🛠 **GitHub** : @urban-succotash
 
-# Licences et crédits #
+## Contact
+Pour toute question, contactez-moi : claude.blet11@outlook.fr
 
-- Développé avec **Microsoft Visual Studio Community 2022**.
-- Assistance technique et support par **Microsoft Copilot**.
-- **Prénommer** © 2023 - Licence **Creative Commons BY-SA 4.0**.
-- Copyright © 2023 **Claude BLET**.
-- Ce logiciel utilise l’IA développée par **Microsoft Copilot**.
+## Formulaire de contact / retour
+- Formulaire actualisé : [Accéder au projet sur GitHub](https://github.com/prenommer/ProjetTest)
+- Signaler un bug ou proposer une amélioration : [Ouvrir une issue GitHub](https://github.com/prenommer/ProjetTest/issues)
+- Contact direct : claude.blet11@outlook.fr
+
+## Licences et crédits
+- Développé avec Microsoft Visual Studio Community 2022.
+- Assistance technique et support par Microsoft Copilot.
+- Prénommer © 2023 - Licence Creative Commons BY-SA 4.0.
+- Copyright © 2023 Claude BLET.
+- Ce logiciel utilise l’IA développée par Microsoft Copilot.
