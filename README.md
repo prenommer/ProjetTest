@@ -52,7 +52,7 @@ https://github.com/prenommer/ProjetTest/blob/main/README.md
 # Liens utiles
 
 - 📌 **Projet complet disponible sur** : Prénommer
-- 📧 **Me contacter** : <prenommer@proton.me>
+- 📧 **Me contacter** : <claude.blet11@Outlook.fr>
 
 # Contributions
 
