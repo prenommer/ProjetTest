@@ -52,7 +52,7 @@ https://github.com/prenommer/ProjetTest/blob/main/README.md
 ### Procédure de mise à jour (3.8.0.0)
 1. Vérifier la présence de `prenommer_setup_3.8.0.0.exe` dans le dossier source.
 2. Lancer **Consulter les mises à jour** depuis l'application.
-3. Laisser l'application se fermer pour que l'installeur mette à jour `C:\Prenommer\Prenommer\`.
+3. Laisser l'application se fermer pour que l'installeur mette à jour `C:\Program Files\Prenommer\`.
 
 ### Notes techniques
 - Le script PowerShell `mise_a_jour.ps1` a été remplacé par une gestion directe en VB.NET.
