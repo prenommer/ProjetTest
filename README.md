@@ -29,7 +29,7 @@ https://github.com/prenommer/ProjetTest/blob/main/README.md
 # Prérequis
 
 - **Système d’exploitation** : Windows 10 ou supérieur.
-- **Espace disque requis** : 500 Mo minimum.
+- **Espace disque requis** : Espace disque requis : quelques Mo pour les fichiers fournis (ex. fichiers .xml ; les fichiers temporaires comme A.tmp pèsent environ 516 Ko et sont supprimés à la fermeture).
 - **Dépendances** : Microsoft .NET Framework (version requise).
 
 # Installation
