@@ -12,12 +12,13 @@ https://github.com/prenommer/ProjetTest/blob/main/README.md
 2. [Prérequis](#prérequis)
 3. [Installation](#installation)
 4. [Exécution en tant qu’administrateur](#exécution-en-tant-quadministrateur)
-5. [Configuration du projet](#configuration-du-projet)
-6. [Liens utiles](#liens-utiles)
-7. [Contributions](#contributions)
-8. [Support](#support)
-9. [Auteur](#auteur)
-10. [Licences et crédits](#licences-et-crédits)
+5. [Historique des versions](#historique-des-versions)
+6. [Configuration du projet](#configuration-du-projet)
+7. [Liens utiles](#liens-utiles)
+8. [Contributions](#contributions)
+9. [Support](#support)
+10. [Auteur](#auteur)
+11. [Licences et crédits](#licences-et-crédits)
 
 # Caractéristiques
 
@@ -38,6 +39,24 @@ https://github.com/prenommer/ProjetTest/blob/main/README.md
 1. Téléchargez prenommer\_setup\_3.7.0.0.7z.
 1. Extrayez l’archive avec **7-Zip** ou un logiciel compatible.
 1. Ouvrez le dossier extrait et **exécutez l’installation en tant qu’administrateur**.
+
+# Historique des versions
+
+## Version 3.8.0.0 (21/04/2026)
+
+### Changements importants
+- **Installeur :** passage de l'archive `.7z` à un exécutable autonome `.exe` (84,2 Mo).
+- **Mise à jour :** refonte du téléchargement avec une copie locale de test avant déploiement Web.
+- **Fermeture :** ajout d'un indicateur de mise à jour (`isUpdating`) pour éviter les alertes intrusives pendant l'installation.
+
+### Procédure de mise à jour (3.8.0.0)
+1. Vérifier la présence de `prenommer_setup_3.8.0.0.exe` dans le dossier source.
+2. Lancer **Consulter les mises à jour** depuis l'application.
+3. Laisser l'application se fermer pour que l'installeur mette à jour `C:\Program Files\Prenommer\`.
+
+### Notes techniques
+- Le script PowerShell `mise_a_jour.ps1` a été remplacé par une gestion directe en VB.NET.
+- Un dossier de transit `C:\Prenommer\tmp\` était mentionné dans cette version.
 
 # Exécution en tant qu'administrateur
 
